@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/godex305/manimations/03_Paramatric_curves/media/videos/03_Cardiode/1080p60/partial_movie_files/Cardiode/3544663784_531769564_223132457.mp4'
